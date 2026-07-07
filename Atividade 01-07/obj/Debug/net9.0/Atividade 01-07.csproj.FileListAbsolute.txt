@@ -1,0 +1,14 @@
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.AssemblyInfoInputs.cache
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.AssemblyInfo.cs
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.csproj.CoreCompileInputs.cache
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\bin\Debug\net9.0\Atividade 01-07.exe
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\bin\Debug\net9.0\Atividade 01-07.deps.json
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\bin\Debug\net9.0\Atividade 01-07.runtimeconfig.json
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\bin\Debug\net9.0\Atividade 01-07.dll
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\bin\Debug\net9.0\Atividade 01-07.pdb
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.dll
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\refint\Atividade 01-07.dll
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.pdb
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\Atividade 01-07.genruntimeconfig.cache
+C:\Users\Aluno_Noite\Desktop\Atividade 01-07\obj\Debug\net9.0\ref\Atividade 01-07.dll
